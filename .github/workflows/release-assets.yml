@@ -22,8 +22,7 @@ jobs:
           tag=v1.0.0
           test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
           fetch_file() {
-            gh api -H 'Accept: application/vnd.github.raw+json' \
-              "repos/$GH_REPO/contents/$1?ref=$GITHUB_SHA"
+            gh api "repos/$GH_REPO/contents/$1?ref=$GITHUB_SHA" --jq .content | base64 --decode
           }
           fetch_file "downloads/$installer" > "$installer"
           fetch_file SHA256SUMS.txt > SHA256SUMS.txt
