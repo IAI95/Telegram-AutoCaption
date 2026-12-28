@@ -7,3 +7,4 @@ zig-out/
 *.pdb
 src/name_test
 !downloads/Telegram-AutoCaption-1.0-Win64.msi
+!downloads/Telegram-AutoCaption-1.0.1-Win64.msi

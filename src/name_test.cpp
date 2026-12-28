@@ -1,4 +1,5 @@
 #include "media.hpp"
+#include "caption.hpp"
 #include <cassert>
 #include <iostream>
 using namespace cy;
@@ -21,5 +22,30 @@ int main(){
     assert(number(150)==L"150");
     persian=true;
     assert(number(150)==L"۱۵۰");
-    std::cout << "16 checks passed.\n";
+    const auto match = L"Match 🧤⚽\uFE0F [clip]";
+    const auto plain = L"Match 🧤⚽ [clip]";
+    assert(parseName(L"Match 🧤⚽\uFE0F [clip].mp4",v) && v.caption==match);
+    assert(sameCaption(match,plain) && sameCaption(plain,match));
+    assert(sameCaption(L"🧤\uFE0F⚽",L"🧤⚽\uFE0F"));
+    assert(sameCaption(L"گل ❤",L"گل ❤️"));
+    assert(sameCaption(L"⚽\uFE0E",L"⚽\uFE0F"));
+    assert(sameCaption(L"1\uFE0F\u20E3",L"1\u20E3"));
+    assert(sameCaption(L"🏳️‍🌈",L"🏳‍🌈"));
+    assert(!sameCaption(L"🏳️‍🌈",L"🏳🌈"));
+    assert(!sameCaption(L"👍🏽",L"👍"));
+    assert(!sameCaption(L"می‌روم",L"میروم"));
+    assert(!sameCaption(L"A\uFE0F",L"A"));
+    assert(!sameCaption(L"12\uFE0F",L"12"));
+    assert(!sameCaption(L"⚽\uFE0F\uFE0F",L"⚽"));
+    assert(!sameCaption(match,L"Match 🧤⚽ [cllp]"));
+    assert(!sameCaption(match,L"Match 🧤🏀 [clip]"));
+    assert(!sameCaption(match,L"Match ⚽ [clip]"));
+    assert(!sameCaption(match,L"Match 🧤⚽  [clip]"));
+    assert(!sameCaption(match,L"") && !sameCaption(L"",L""));
+    assert(!sameCaption(match,L"Match 🧤⚽ [clip]x"));
+    constexpr wchar_t contents[]=L"⚽\uFE0F";
+    assert(matchesClipboard(L"⚽",contents,3));
+    assert(!matchesClipboard(L"⚽",contents,2));
+    assert(!matchesClipboard(L"⚽",nullptr,0));
+    std::cout << "Filename and caption checks passed.\n";
 }

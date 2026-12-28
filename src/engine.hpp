@@ -1,5 +1,6 @@
 #pragma once
 #include "clipboard.hpp"
+#include "caption.hpp"
 namespace cy {
 inline bool telegram(HWND h) {
     if(!h || !IsWindowVisible(h) || (GetWindowLongPtrW(h,GWL_EXSTYLE)&WS_EX_TOOLWINDOW))return false;
@@ -200,8 +201,7 @@ struct Engine {
         if(bytes<sizeof(wchar_t))return Read::Busy;
         auto ptr=(const wchar_t*)GlobalLock(mem);
         if(!ptr)return Read::Busy;
-        auto len=(name().size()+1)*sizeof(wchar_t);
-        bool equal=bytes>=len&&!memcmp(ptr,name().c_str(),len);
+        bool equal=matchesClipboard(name(),ptr,bytes/sizeof(wchar_t));
         Read result=equal?Read::Match:(*ptr==0?Read::Empty:Read::Different);
         GlobalUnlock(mem);verifiedSequence=GetClipboardSequenceNumber();
         return result;

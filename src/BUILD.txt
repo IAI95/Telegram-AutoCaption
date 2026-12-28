@@ -1,4 +1,4 @@
-Telegram AutoCaption 1.0.0
+Telegram AutoCaption 1.0.1
 The Windows x64 installer is available under Releases. The application has no additional runtime dependencies.
 
 To build from source, run these two commands in this directory with Zig 0.14.1 on PATH.

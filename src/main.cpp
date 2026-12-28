@@ -6,7 +6,7 @@
 #include <cmath>
 
 namespace cy {
-constexpr wchar_t Class[]=L"TelegramAutoCaptionMain1", ToastClass[]=L"TelegramAutoCaptionStatus1", AppName[]=L"Telegram AutoCaption 1.0";
+constexpr wchar_t Class[]=L"TelegramAutoCaptionMain1", ToastClass[]=L"TelegramAutoCaptionStatus1", AppName[]=L"Telegram AutoCaption 1.0.1";
 constexpr COLORREF teal=RGB(8,125,121), dark=RGB(20,46,57), dim=RGB(78,100,111),
     bg=RGB(244,248,249), white=RGB(255,255,255), line=RGB(219,230,232),
     tint=RGB(225,246,241), pale=RGB(239,245,247), deep=RGB(5,94,92);
@@ -130,9 +130,9 @@ void panel(HDC dc){
     RECT r;GetClientRect(root,&r);fill(dc,r,bg);
     DrawIconEx(dc,px(22),px(19),mark,px(52),px(52),0,nullptr,DI_NORMAL);
     label(dc,L"Telegram AutoCaption",rect(87,11,293,39),header,dark,DT_LEFT);
-    card(dc,rect(88,52,37,20),tint,tint,6);
-    label(dc,L"v1",rect(88,51,37,21),small,deep,DT_CENTER);
-    label(dc,tr(L"نام ویدئو، بدون پسوند",L"Captions from filenames"),rect(134,46,238,30),body,dim,persian?DT_LEFT|DT_RTLREADING:DT_LEFT);
+    card(dc,rect(88,52,62,20),tint,tint,6);
+    label(dc,L"v1.0.1",rect(88,51,62,21),small,deep,DT_CENTER);
+    label(dc,tr(L"نام ویدئو، بدون پسوند",L"Captions from filenames"),rect(158,46,221,30),body,dim,persian?DT_LEFT|DT_RTLREADING:DT_LEFT);
     if(showHelp){instructions(dc);return;}
     card(dc,rect(22,91,556,92),white,line);
     label(dc,tr(L"ویدئوها را اینجا رها کنید",L"Drop videos here"),place(26,104,293,32),bold,dark,center());
@@ -382,7 +382,7 @@ int run(HINSTANCE mod,int show){
     scale=std::max(scale,.75);
     body=type(15);medium=type(15,600);bold=type(17,700);small=type(13);header=type(22,700);
     surface=CreateSolidBrush(white);
-    mark=(HICON)LoadImageW(mod,MAKEINTRESOURCEW(1),IMAGE_ICON,px(54),px(54),LR_DEFAULTCOLOR);
+    mark=(HICON)LoadImageW(mod,MAKEINTRESOURCEW(1),IMAGE_ICON,px(52),px(52),LR_DEFAULTCOLOR);
     for(int i=0;i<4;i++)flags[i]=(HICON)LoadImageW(mod,MAKEINTRESOURCEW(2+i),IMAGE_ICON,px(48),px(48),LR_DEFAULTCOLOR);
     WNDCLASSEXW wc{sizeof(wc)};
     wc.hInstance=mod;wc.hCursor=LoadCursorW(nullptr,IDC_ARROW);

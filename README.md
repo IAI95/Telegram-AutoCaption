@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/IAI95/Telegram-AutoCaption/releases/download/v1.0.0/Telegram-AutoCaption-1.0-Win64.msi">Download for Windows · دانلود مستقیم برای ویندوز</a></strong><br>
-  Version 1.0 · Windows 10 / 11 · 64-bit · MSI<br>
+  <strong><a href="https://github.com/IAI95/Telegram-AutoCaption/releases/download/v1.0.1/Telegram-AutoCaption-1.0.1-Win64.msi">Download for Windows · دانلود مستقیم برای ویندوز</a></strong><br>
+  Version 1.0.1 · Windows 10 / 11 · 64-bit · MSI<br>
   <a href="#english">English guide</a> · <a href="#persian">راهنمای فارسی</a> · <a href="#screenshots">Screenshots · تصاویر</a>
 </p>
 
@@ -26,10 +26,12 @@
 
 اگر در حالت فشردهٔ تلگرام نام ویدئو در کپشن نمی‌آید، کافی است یک یا چند ویدئو را روی برنامه رها کنید. برای نمونه، کپشن فایل <bdi>قسمت ۱۲.mp4</bdi> می‌شود <strong>قسمت ۱۲</strong>. نقطه‌های داخل نام فایل حفظ می‌شوند.
 
+<p><strong>تغییرات نسخهٔ ۱٫۰٫۱</strong> — خطای ۲۳ هنگام کپی نام‌هایی مثل <bdi>Match 🧤⚽️.mp4</bdi> رفع شد. اگر تلگرام فقط نشانهٔ نامرئی نمایش ایموجی را تغییر دهد، بررسی کپشن ادامه پیدا می‌کند. نام فایل اصلی دست‌نخورده می‌ماند.</p>
+
 <p><strong>ارسال بلافاصله و بدون تأیید شروع می‌شود.</strong> بار اول یک ویدئوی کوتاه را در «پیام‌های ذخیره‌شده» امتحان کنید.</p>
 
 <ol>
-<li>نسخهٔ قبلی را ببندید. <a href="https://github.com/IAI95/Telegram-AutoCaption/releases/download/v1.0.0/Telegram-AutoCaption-1.0-Win64.msi">فایل نصبی ویندوز</a> را اجرا کنید و برنامه را از دسکتاپ یا منوی شروع باز کنید.</li>
+<li>نسخهٔ قبلی را ببندید. <a href="https://github.com/IAI95/Telegram-AutoCaption/releases/download/v1.0.1/Telegram-AutoCaption-1.0.1-Win64.msi">فایل نصبی ویندوز</a> را اجرا کنید و برنامه را از دسکتاپ یا منوی شروع باز کنید.</li>
 <li>فقط یک پنجرهٔ تلگرام دسکتاپ باز بگذارید. وارد چت، گروه یا کانال مقصد شوید و مطمئن شوید که کادر پیام خالی است. جست‌وجو، ویرایش پیام و پیش‌نمایش قبلی را ببندید.</li>
 <li>حالت ارسال فشرده را در خود تلگرام انتخاب کنید. اگر با <kbd>Ctrl+Enter</kbd> پیام می‌فرستید، گزینهٔ مربوط را در برنامه فعال کنید.</li>
 <li>ویدئوها را روی پنجره بکشید و رها کنید. تا پایان صف، تلگرام را در پیش‌زمینه نگه دارید و از ماوس، صفحه‌کلید و کلیپ‌بورد استفاده نکنید.</li>
@@ -49,9 +51,11 @@
 
 When Telegram Desktop sends a compressed video, its filename may be missing from the caption. Telegram AutoCaption uses the filename without its last extension. For example, <code>Travel Diary.01.mkv</code> becomes <strong>Travel Diary.01</strong>. It preserves Persian text, spaces and dots.
 
+**New in 1.0.1** — Fixed error 23 when Telegram adds or removes an emoji presentation selector in a name such as <code>Match 🧤⚽️.mp4</code>. The app still checks the actual emoji and the full caption.
+
 **Dropping files starts sending immediately, without a confirmation prompt.** Try one short video in **Saved Messages** first.
 
-1. Close any older version. Run the [Windows installer](https://github.com/IAI95/Telegram-AutoCaption/releases/download/v1.0.0/Telegram-AutoCaption-1.0-Win64.msi) and launch the app from your desktop or Start menu.
+1. Close any older version. Run the [Windows installer](https://github.com/IAI95/Telegram-AutoCaption/releases/download/v1.0.1/Telegram-AutoCaption-1.0.1-Win64.msi) and launch the app from your desktop or Start menu.
 2. Open the destination chat, group or channel in a single Telegram Desktop window. Leave the message field empty and close search, edits and old previews.
 3. Select compressed video mode in Telegram. If you normally send with <kbd>Ctrl+Enter</kbd>, check the corresponding box in the app.
 4. Drop one or more videos onto the app. Keep Telegram in front and avoid using the keyboard, mouse or clipboard until the queue finishes.
@@ -73,8 +77,9 @@ A finished queue does not confirm completed uploads. Keep Telegram connected. Te
 
 ### Build and verification
 
-- [Windows installer and release notes](https://github.com/IAI95/Telegram-AutoCaption/releases/tag/v1.0.0) · [Direct mirror · لینک جایگزین](https://raw.githubusercontent.com/IAI95/Telegram-AutoCaption/main/downloads/Telegram-AutoCaption-1.0-Win64.msi) · [SHA-256 checksum](SHA256SUMS.txt)
+- [Windows installer and release notes](https://github.com/IAI95/Telegram-AutoCaption/releases/tag/v1.0.1) · [Direct mirror · لینک جایگزین](https://raw.githubusercontent.com/IAI95/Telegram-AutoCaption/main/downloads/Telegram-AutoCaption-1.0.1-Win64.msi) · [SHA-256 checksum](SHA256SUMS.txt)
 - [Build the C++17 app with Zig 0.14.1](src/BUILD.txt) · [Filename tests](src/name_test.cpp)
+- [Unicode emoji data license](src/UNICODE-LICENSE.txt) · [Emoji ranges](src/emoji_ranges.inc)
 - The installer is unsigned. Installation, queue handling and caption checks were tested under Wine with an offline Qt simulator. The screenshots show the actual app with sample filenames. Live Telegram delivery has not been verified.
 
 Independent project, unaffiliated with Telegram.

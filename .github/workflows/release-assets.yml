@@ -18,8 +18,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          installer=Telegram-AutoCaption-1.0-Win64.msi
-          tag=v1.0.0
+          installer=Telegram-AutoCaption-1.0.1-Win64.msi
+          tag=v1.0.1
           test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
           fetch_file() {
             gh api "repos/$GH_REPO/contents/$1?ref=$GITHUB_SHA" --jq .content | base64 --decode
