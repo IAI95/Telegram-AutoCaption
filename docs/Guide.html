@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Telegram AutoCaption 1.0 | راهنما · Help</title><style>
+*{box-sizing:border-box}html{background:#f2f7f7;color:#142e39}body{max-width:740px;margin:32px auto;padding:0 20px 24px;font:16px/2.1 'Segoe UI',Tahoma,'DejaVu Sans',sans-serif}
+header{display:flex;align-items:center;gap:16px}svg{width:62px;height:62px;flex-shrink:0}h1,h2,p{margin:0}h1{font-size:28px;line-height:1.55}header p{font-size:14px;color:#49646f}
+section{margin-top:22px;border:1px solid #d6e5e5;border-radius:16px;padding:20px 26px;background:white}h2{font-size:20px;color:#076967;margin-bottom:8px}ol{padding-inline-start:24px;margin:0}li{padding-inline-start:5px;margin:0 0 8px}li::marker{font-weight:bold;color:#087d79}li:last-child{margin:0}
+kbd,bdi[dir=ltr]{direction:ltr;unicode-bidi:isolate}kbd{display:inline-block;font:bold 14px/1.6 'Segoe UI',Arial,sans-serif;border:1px solid #bdd5d7;border-bottom-width:2px;border-radius:6px;padding:0 7px;background:#f6fafb;color:#075d5a}strong{font-weight:650}p+p{margin-top:10px}
+.sample{display:flex;justify-content:center;align-items:center;gap:20px;direction:ltr;flex-wrap:wrap;background:#e4f6f1;border-radius:10px;margin-top:16px;padding:10px 12px;color:#055a57;font-size:16px}
+footer{padding:18px 4px 0;font-size:13px;color:#49646f}footer p+p{margin:6px 0 0}
+@media(max-width:550px){body{font-size:15px;margin-top:18px;padding:0 12px}section{padding:16px}h1{font-size:24px}.sample{gap:9px;font-size:14px}}
+@media print{body{margin:0 auto;font-size:12px;line-height:1.9}header p,footer{font-size:11px}h2{font-size:16px}h1{font-size:21px}section{padding:12px 16px;margin-top:12px;break-inside:avoid}kbd,.sample{font-size:12px}svg{width:44px;height:44px}}
+
+nav{display:flex;justify-content:flex-end;gap:22px;padding:0 4px 15px}a{color:#016e73}h1{direction:ltr;unicode-bidi:isolate;text-align:start}
+[dir=rtl] h1{text-align:right}
+article:not(:first-of-type){margin-top:52px;padding-top:35px;border-top:2px solid #bdcece}
+@media print{article:not(:first-of-type){break-before:page}nav{display:none}}
+</style>
+<body><nav><a href="#fa" lang="fa">فارسی</a><a href="#en">English</a></nav>
+<article id="fa" lang="fa" dir="rtl"><header>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#38b8ef"/>
+      <stop offset="1" stop-color="#1687d3"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#183a65"/>
+      <stop offset="1" stop-color="#092447"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="55" r="54" fill="url(#sky)"/>
+  <path fill="#fff" d="M29 46.5C47.3 38.6 59.4 33.3 65.5 30.8 82.9 23.5 86.6 22.2 89 22.1 92 22 93.1 23.9 92.8 27 92.2 35.2 88.5 55.3 86.4 66.1 85.5 70.7 83.9 72.3 81.1 72.4 77.3 72.5 74.4 69.9 70.8 67.5 65.2 63.8 61.9 61.5 56.5 58 50.3 53.9 54.4 51.7 57.9 48.2 59.2 47 74.9 32.7 75.3 31.4 75.6 30.4 74.9 30 74 30.4 72.9 30.9 62.2 38 42 51.6 39 53.6 36.3 54.1 33.9 53.6 31.3 53 26.7 51.8 25.7 50.6 24.5 49.1 25.5 48 29 46.5Z" transform="translate(-3 -4) scale(1.09 1.06)"/>
+  <rect x="8" y="79" width="112" height="47" rx="15" fill="url(#night)" stroke="white" stroke-width="3.5"/>
+  <rect x="23" y="90" width="42" height="26" rx="6" fill="#71e7ed"/>
+  <path d="M39 95 52 103 39 111Z" fill="#0c294b"/>
+  <path fill="white" fill-rule="evenodd" d="M73 117 84 88H94L105 117H96.6L94.6 111H83.4L81.4 117ZM85.3 105H92.7L89 94Z"/>
+</svg>
+
+<div><h1>Telegram AutoCaption 1.0</h1><p>برای تلگرام دسکتاپ در ویندوز ۱۰ و ۱۱، نسخهٔ ۶۴ بیتی</p></div>
+</header>
+<section><h2>انتخاب زبان</h2>
+<p>اگر زبان نمایش ویندوز فارسی باشد، برنامه با زبان فارسی باز می‌شود. برای زبان‌های دیگر، رابط کاربری انگلیسی است. با کلیک روی پرچم شیر و خورشید ایران یا پرچم آمریکا کنار «راهنما»، زبان این اجرا را تغییر دهید. حلقهٔ سبز دور پرچم، زبان فعال را نشان می‌دهد.</p>
+<p>انتخاب زبان بر نام فایل‌ها و کپشن‌ها اثری ندارد. هنگام کار صف، برای تغییر زبان ابتدا صف را متوقف کنید.</p></section>
+<section>
+<h2>رها کردن فایل‌ها یعنی ارسال به چت باز</h2>
+<p><strong>برنامه تأیید نمی‌گیرد.</strong> برای آزمایش اول، «پیام‌های ذخیره‌شده» را در تلگرام باز کنید و یک ویدئوی کوتاه روی برنامه بکشید.</p>
+<ol style="margin-top:15px">
+<li>نسخهٔ قبلی را ببندید. فایل نصب <bdi dir="ltr">MSI</bdi> را اجرا کنید و «نصب» را بزنید. برنامهٔ <strong><bdi dir="ltr">Telegram AutoCaption</bdi></strong> را از دسکتاپ یا منوی شروع باز کنید.</li>
+<li>فقط یک پنجره از تلگرام دسکتاپ باز بگذارید. وارد چت، گروه یا کانال مقصد شوید. جستجو، ویرایش پیام، پاسخ و پیش‌نمایش قبلی را ببندید. کادر پیام را خالی بگذارید.</li>
+<li>اگر در تلگرام با <kbd>Enter</kbd> ارسال می‌کنید، تنظیمی لازم نیست. اگر میان‌بر شما <kbd>Ctrl+Enter</kbd> است، گزینهٔ پایین پنجرهٔ برنامه را فعال کنید.</li>
+<li>یک یا چند ویدئو را از پوشهٔ ویندوز روی پنجرهٔ برنامه بکشید و رها کنید. برنامه تلگرام را فعال می‌کند و ویدئوها را به‌ترتیب، هر کدام در یک پست جداگانه، با نام فایل بدون پسوند می‌فرستد.</li>
+<li>تا پایان صف پنجره را عوض نکنید، چیزی کپی نکنید و با صفحه‌کلید و ماوس کار نکنید. برای توقف <kbd>Esc</kbd> بزنید. این کار موارد تحویل‌داده‌شده به تلگرام را لغو نمی‌کند.</li>
+</ol>
+<div class="sample"><bdi dir="ltr">Video.12.mp4</bdi><span>→</span><bdi dir="ltr">Video.12</bdi></div>
+</section>
+<section>
+<h2>خالی کردن صف</h2>
+<p>کنار عنوان صف ویدئوها روی <strong>«خالی کردن صف»</strong> کلیک کنید. فهرست همان لحظه و بدون تأیید پاک می‌شود. اگر برنامه مشغول باشد، ادامهٔ ارسال را متوقف می‌کند. فایل‌های اصلی روی دیسک باقی می‌مانند.</p>
+<p>ویدئوهایی که قبلاً به تلگرام تحویل داده شده‌اند همچنان در تلگرام آپلود می‌شوند. اگر پیش‌نمایش یا پیش‌نویسی باز مانده، پیش از شروع صف جدید آن را بررسی و ببندید.</p>
+</section>
+<section>
+<h2>بررسی کپشن پیش از ارسال</h2>
+<p>برنامه ابتدا نام ویدئو را بدون پسوند در کادر پیام می‌گذارد و بعد ویدئو را پیوست می‌کند تا تلگرام همان متن را به کپشن منتقل کند. دیده‌شدن نام پیش از باز شدن پیش‌نمایش طبیعی است. برنامه برای نام فایل پیام جداگانه نمی‌فرستد.</p>
+<p>پیش از ارسال، برنامه متن کادر را دوباره می‌خواند. اگر کادر خالی باشد، یک بار نام را در آن قرار می‌دهد. اگر متن دوباره پاک شود یا با نام ویدئو تطبیق نداشته باشد، صف متوقف می‌شود.</p>
+</section>
+<section>
+<h2>فشرده‌سازی و مقصد</h2>
+<p>برنامه از تنظیمات ارسال خود تلگرام استفاده می‌کند. اگر تلگرام ویدئو را به‌صورت فایل می‌فرستد، یک‌بار حالت فشرده را در تلگرام انتخاب و ذخیره کنید. همهٔ قالب‌ها و کدک‌ها قابلیت پخش مستقیم در تلگرام ندارند.</p>
+<p>مقصد همان گفت‌وگوی باز در حساب فعلی است. برنامه شناسهٔ چت را از سرور نمی‌گیرد. اگر تلگرام نام چت را در عنوان پنجره نشان ندهد، تغییر چت در همان پنجره همیشه قابل تشخیص نیست. قبل از رها کردن فایل‌ها مقصد را بررسی کنید.</p>
+</section>
+<section>
+<h2>اگر صف متوقف شد</h2>
+<p>شمارهٔ خطا پایین صف ویدئوها نمایش داده می‌شود. در صورت توقف، پیش از تکرار، چت و پیش‌نمایش را بررسی کنید.</p>
+<p><strong>۱۱ تا ۱۷</strong> — فقط یک پنجرهٔ تلگرام را باز نگه دارید. مطمئن شوید فایل‌ها در دسترس‌اند.</p>
+<p><strong>۲۱ تا ۲۴</strong> — پیش‌نویس چت و کلیپ‌بورد را بررسی کنید. اگر متن مهمی در کادر پیام است آن را ذخیره کنید و سپس کادر را خالی بگذارید.</p>
+<p><strong>۳۱ تا ۳۶</strong> — کادر کپشن یا انتقال نام تأیید نشده است. ارسال خودکار این مورد متوقف می‌شود. قبل از تلاش دوباره، پنجرهٔ پیش‌نمایش را ببندید.</p>
+<p><strong>۴۱ و ۵۱</strong> — نتیجهٔ فرمان ارسال مشخص نیست. اگر نام در پیش‌نمایش مانده و زیر آن خط خالی اضافه شده، میان‌بر ارسال تلگرام را بررسی کنید.</p>
+<p>در تلگرام بررسی کنید کدام ویدئوها در صف آپلود قرار گرفته‌اند. فقط موارد باقی‌مانده را دوباره روی برنامه بیندازید. پایان صف برنامه به‌معنای پایان آپلود روی سرور نیست. برای ادامهٔ آپلود، تلگرام را باز و متصل نگه دارید.</p>
+<p>از نسخهٔ رسمی ویندوز با نام <bdi dir="ltr">Telegram.exe</bdi> استفاده کنید. هر دو برنامه را بدون دسترسی مدیر اجرا کنید. اگر ویندوز اجازه نداد پنجرهٔ تلگرام خودکار فعال شود، دو پنجره را کنار هم بگذارید و از دکمهٔ «انتخاب و ارسال خودکار» استفاده کنید.</p>
+</section>
+<section>
+<h2>حذف برنامه</h2>
+<p>برنامه را ببندید. در تنظیمات ویندوز، فهرست برنامه‌های نصب‌شده را باز کنید، <bdi dir="ltr">Telegram AutoCaption</bdi> را پیدا کنید و گزینهٔ <bdi dir="ltr">Uninstall</bdi> را بزنید.</p>
+</section>
+<footer>
+<p>برنامه برای انتقال فایل و بررسی کپشن از کلیپ‌بورد ویندوز استفاده می‌کند و در پایان تلاش می‌کند محتوای قبلی را برگرداند. برخی قالب‌ها ممکن است بازیابی نشوند. برنامه به تصویر صفحه، کد ورود، ربات و دسترسی مدیر احتیاج ندارد.</p>
+<p>نسخهٔ ۱٫۰ بدون امضای دیجیتال است. این ابزار مستقل است و وابستگی رسمی به تلگرام ندارد. کد برنامه در فایل <bdi dir="ltr">Source.zip</bdi> کنار فایل اجرایی قرار دارد. آزمون‌ها آفلاین و در محیط Wine با یک برنامهٔ آزمایشی Qt انجام شده‌اند. ارسال واقعی در تلگرام آزمایش نشده است.</p>
+</footer></article><article id="en" lang="en" dir="ltr"><header><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#38b8ef"/>
+      <stop offset="1" stop-color="#1687d3"/>
+    </linearGradient>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#183a65"/>
+      <stop offset="1" stop-color="#092447"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="55" r="54" fill="url(#sky)"/>
+  <path fill="#fff" d="M29 46.5C47.3 38.6 59.4 33.3 65.5 30.8 82.9 23.5 86.6 22.2 89 22.1 92 22 93.1 23.9 92.8 27 92.2 35.2 88.5 55.3 86.4 66.1 85.5 70.7 83.9 72.3 81.1 72.4 77.3 72.5 74.4 69.9 70.8 67.5 65.2 63.8 61.9 61.5 56.5 58 50.3 53.9 54.4 51.7 57.9 48.2 59.2 47 74.9 32.7 75.3 31.4 75.6 30.4 74.9 30 74 30.4 72.9 30.9 62.2 38 42 51.6 39 53.6 36.3 54.1 33.9 53.6 31.3 53 26.7 51.8 25.7 50.6 24.5 49.1 25.5 48 29 46.5Z" transform="translate(-3 -4) scale(1.09 1.06)"/>
+  <rect x="8" y="79" width="112" height="47" rx="15" fill="url(#night)" stroke="white" stroke-width="3.5"/>
+  <rect x="23" y="90" width="42" height="26" rx="6" fill="#71e7ed"/>
+  <path d="M39 95 52 103 39 111Z" fill="#0c294b"/>
+  <path fill="white" fill-rule="evenodd" d="M73 117 84 88H94L105 117H96.6L94.6 111H83.4L81.4 117ZM85.3 105H92.7L89 94Z"/>
+</svg>
+<div><h1>Telegram AutoCaption 1.0</h1><p>Telegram Desktop for Windows 10 and 11, 64-bit</p></div></header>
+<section><h2>Choose a language</h2><p>The app opens in Persian when the Windows display language is Persian. For all other display languages it opens in English. Select the Lion and Sun flag for Persian or the US flag for English. The ring shows the current language.</p><p>Choose a language before starting a queue. Your choice lasts for this session and does not change the filenames or captions.</p></section>
+<section><h2>Dropping videos sends them immediately</h2><p><strong>There is no confirmation step.</strong> Try a short video in Saved Messages first.</p><ol>
+<li>Close any previous version. Run the MSI and open Telegram AutoCaption from the desktop or Start menu.</li>
+<li>Keep a single Telegram Desktop window open on the destination chat. Close search, replies, edits, and old previews. Leave the message field empty.</li>
+<li>Set Telegram to send compressed videos. If you send with <kbd>Ctrl+Enter</kbd>, check the box in the app. Otherwise leave it unchecked.</li>
+<li>Drop one or more videos on the window or click <strong>Choose and send</strong>. Each is sent separately. The caption is the filename without the final extension.</li>
+<li>Keep Telegram in front and avoid using the keyboard, mouse and clipboard until the queue finishes. Press <kbd>Esc</kbd> to stop.</li>
+</ol><div class="sample">Video.12.mp4 &nbsp; → &nbsp; Video.12</div></section>
+<section><h2>Clear queue</h2><p>Click <strong>Clear queue</strong> once to clear the list and stop the remaining work. The original videos and uploads already handed to Telegram are unaffected. Check the chat for an open preview or a draft before retrying.</p></section>
+<section><h2>How the caption is checked</h2><p>The app uses the Windows clipboard to enter the name as a draft, then attaches the video. Telegram can move that draft into the preview. The app checks the caption, tries to fill a blank field once, and stops if the text cannot be verified. It tries to restore the clipboard afterward, though some formats cannot be restored.</p><p>Telegram determines compression and playable formats. The destination is the current chat. A change within the same window may go undetected if the title stays the same. Check the chat before dropping videos.</p></section>
+<section><h2>If the queue stops</h2><p><strong>11–17</strong> Check the files and leave only the intended Telegram Desktop window open. Use the official Telegram.exe. Run both apps without administrator privileges.</p>
+<p><strong>21–24</strong> Check the clipboard and save any important text before clearing the chat draft.</p>
+<p><strong>31–36</strong> The preview or caption could not be verified. Check and close any remaining preview.</p>
+<p><strong>41 and 51</strong> Verify the last submission and the send shortcut in Telegram.</p>
+<p>Retry only outstanding videos. Finishing the local queue does not confirm a completed upload. Keep Telegram open and connected.</p></section>
+<section><h2>Uninstall</h2><p>Close the app. In Windows Settings, open Installed apps, find Telegram AutoCaption and choose Uninstall.</p></section>
+<footer>Independent, unsigned desktop utility. Not affiliated with Telegram. The application source is in Source.zip next to the executable. Tested offline under Wine with a Qt simulator. No live Telegram messages were sent.</footer></article></body></html>

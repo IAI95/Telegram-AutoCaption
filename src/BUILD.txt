@@ -1,0 +1,15 @@
+Telegram AutoCaption 1.0.0
+The Windows x64 installer is available under Releases. The application has no additional runtime dependencies.
+
+To build from source, run these two commands in this directory with Zig 0.14.1 on PATH.
+
+zig rc app.rc info.res
+zig c++ -target x86_64-windows-gnu -std=c++17 -Os -fno-exceptions -DNOMINMAX -DWINVER=0x0A00 -DUNICODE -D_UNICODE -municode -Wl,--subsystem,windows -Wl,--strip-all main.cpp info.res -o TelegramAutoCaption.exe -lgdi32 -luser32 -lshell32 -lole32 -lcomdlg32 -lcomctl32 -lshlwapi -luuid -ldwmapi -luxtheme
+
+Optional filename tests on a host with a C++17 compiler
+
+g++ -std=c++17 name_test.cpp -o name_test
+
+The Persian language button uses a circular rendering of the public domain historical flag
+State flag of the Imperial State of Iran (with standardized lion and sun)
+https://commons.wikimedia.org/wiki/File:State_flag_of_the_Imperial_State_of_Iran_(with_standardized_lion_and_sun).svg

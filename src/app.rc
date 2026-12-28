@@ -1,0 +1,31 @@
+1 ICON "logo.ico"
+2 ICON "ir0.ico"
+3 ICON "ir1.ico"
+4 ICON "us0.ico"
+5 ICON "us1.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "FileDescription", "Telegram AutoCaption"
+   VALUE "FileVersion", "1.0.0"
+   VALUE "InternalName", "Telegram AutoCaption"
+   VALUE "OriginalFilename", "TelegramAutoCaption.exe"
+   VALUE "ProductName", "Telegram AutoCaption"
+   VALUE "ProductVersion", "1.0.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

@@ -1,0 +1,8 @@
+.zig-cache/
+zig-out/
+*.obj
+*.res
+*.exe
+*.msi
+*.pdb
+src/name_test
