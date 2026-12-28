@@ -73,7 +73,7 @@ A finished queue does not confirm completed uploads. Keep Telegram connected. Te
 
 ### Build and verification
 
-- [Windows installer and release notes](https://github.com/IAI95/Telegram-AutoCaption/releases/tag/v1.0.0) · [SHA-256 checksum](SHA256SUMS.txt)
+- [Windows installer and release notes](https://github.com/IAI95/Telegram-AutoCaption/releases/tag/v1.0.0) · [Direct mirror · لینک جایگزین](https://raw.githubusercontent.com/IAI95/Telegram-AutoCaption/main/downloads/Telegram-AutoCaption-1.0-Win64.msi) · [SHA-256 checksum](SHA256SUMS.txt)
 - [Build the C++17 app with Zig 0.14.1](src/BUILD.txt) · [Filename tests](src/name_test.cpp)
 - The installer is unsigned. Installation, queue handling and caption checks were tested under Wine with an offline Qt simulator. The screenshots show the actual app with sample filenames. Live Telegram delivery has not been verified.
 

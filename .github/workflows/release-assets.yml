@@ -1,0 +1,33 @@
+name: Attach verified Windows installer
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  attach:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify installer and attach to the existing draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          installer=Telegram-AutoCaption-1.0-Win64.msi
+          tag=v1.0.0
+          test "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true
+          fetch_file() {
+            gh api -H 'Accept: application/vnd.github.raw+json' \
+              "repos/$GH_REPO/contents/$1?ref=$GITHUB_SHA"
+          }
+          fetch_file "downloads/$installer" > "$installer"
+          fetch_file SHA256SUMS.txt > SHA256SUMS.txt
+          test "$(wc -l < SHA256SUMS.txt)" -eq 1
+          test "$(sha256sum "$installer")" = "$(cat SHA256SUMS.txt)"
+          sha256sum --check --strict SHA256SUMS.txt
+          gh release upload "$tag" "$installer" SHA256SUMS.txt
